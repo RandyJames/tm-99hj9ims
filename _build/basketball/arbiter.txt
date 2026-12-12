@@ -1,0 +1,78 @@
+#gv
+2026-12-07|7:00 PM|@|Concord-Carlisle High School|Concord Carlisle High School|Hayes Gymnasium||S|4467339
+2026-12-11|6:00 PM|vs|Nashoba Regional|Maynard High School|MHS Gym|L 47-52|N|4439274
+2026-12-15|6:00 PM|@|Quabbin|Quabbin|HS Gym||L|4439304
+2026-12-18|7:00 PM|vs|Lunenburg Middle High School|Maynard High School|MHS Gym||L|4439028
+2026-12-22|7:00 PM|@|Hudson High School|Hudson High School|HHS GYM - MAIN COURT||L|4438955
+2026-12-28|4:00 PM|@|Hopedale Jr/Sr High School|Millis High School|Marak Gymnasium||N|5227059
+2027-01-04|6:00 PM|@|Clinton Public Schools|Clinton High School|Clinton High School Gymnasium||L|4438935
+2027-01-12|7:00 PM|@|Littleton|Littleton High School|Gymnasium||L|4438969
+2027-01-15|7:00 PM|vs|Tyngsborough|Maynard High School|MHS Gym||L|4030718
+2027-01-19|7:00 PM|vs|Quabbin|Maynard High School|MHS Gym||L|4439304
+2027-01-22|7:00 PM|@|Lunenburg Middle High School|Lunenburg Middle High School|Memorial Gymnasium||L|4439028
+2027-01-26|7:00 PM|vs|Hudson High School|Maynard High School|MHS Gym||L|4438955
+2027-01-28|6:00 PM|@|Lincoln-Sudbury Regional High School|Lincoln-Sudbury Regional High School (Sudbury)|Gym 1||L|4067800
+2027-01-29|7:00 PM|vs|Clinton Public Schools|Maynard High School|MHS Gym||L|4438935
+2027-02-02|7:00 PM|vs|Advanced Math & Science Academy Charter|Maynard High School|MHS Gym||N|7555229
+2027-02-05|7:00 PM|vs|Littleton|Maynard High School|MHS Gym||L|4438969
+2027-02-09|6:00 PM|@|Tyngsborough|Tyngsborough HS|Gym||L|4030718
+2027-02-13|7:00 PM|@|@ TBA|Not Listed|||T|
+2027-02-15|TBA|@|@ TBA|Clark University|Kneller Center||T|
+2027-02-19|TBA|@|@ TBA|Clark University|Kneller Center||T|
+#gjv
+2026-12-11|4:30 PM|vs|Nashoba Regional|Maynard High School|MHS Gym||N|9273637
+2026-12-15|4:30 PM|@|Quabbin|Quabbin|HS Gym||L|4439303
+2026-12-18|5:30 PM|vs|Lunenburg Middle High School|Maynard High School|MHS Gym||L|4439027
+2026-12-22|5:30 PM|@|Hudson High School|Hudson High School|HHS GYM - MAIN COURT||L|4438954
+2027-01-04|4:30 PM|@|Clinton Public Schools|Clinton High School|Clinton High School Gymnasium||L|9271590
+2027-01-12|5:30 PM|@|Littleton|Littleton High School|Gymnasium||L|4438968
+2027-01-15|5:30 PM|vs|Tyngsborough|Maynard High School|MHS Gym||L|4439319
+2027-01-19|5:30 PM|vs|Quabbin|Maynard High School|MHS Gym||L|4439303
+2027-01-22|5:30 PM|@|Lunenburg Middle High School|Lunenburg Middle High School|Memorial Gymnasium||L|4439027
+2027-01-26|5:30 PM|vs|Hudson High School|Maynard High School|MHS Gym||L|4438954
+2027-01-28|4:30 PM|@|Lincoln-Sudbury Regional High School|Lincoln-Sudbury Regional High School (Sudbury)|Gym 1||L|4334546
+2027-01-29|5:30 PM|vs|Clinton Public Schools|Maynard High School|MHS Gym||L|9271590
+2027-02-02|5:30 PM|vs|Advanced Math & Science Academy Charter|Maynard High School|MHS Gym||N|7555227
+2027-02-05|5:30 PM|vs|Littleton|Maynard High School|MHS Gym||L|4438968
+2027-02-09|4:30 PM|@|Tyngsborough|Tyngsborough HS|Gym||L|4439319
+#bv
+2026-12-04|4:00 PM|@|Acton-Boxborough|Acton-Boxborough Regional High School|Upper Gym (Regan Gym)||S|4433360
+2026-12-08|5:30 PM|@|Waltham High School|Waltham HS|Main Gym||S|4457156
+2026-12-11|7:00 PM|@|Nashoba Regional|Nashoba Regional HS|Gym A (Upper Gym)|W 56-42|N|7645809
+2026-12-15|7:00 PM|vs|Quabbin|Maynard High School|MHS Gym||L|6009742
+2026-12-18|7:00 PM|@|Lunenburg Middle High School|Lunenburg Middle High School|Memorial Gymnasium||L|1499575
+2026-12-22|7:00 PM|vs|Hudson High School|Maynard High School|MHS Gym||L|6615705
+2026-12-29|6:00 PM|vs|Sutton High School|Maynard High School|MHS Gym||N|5967009
+2026-12-31|12:00 PM|@|Keefe Technical High School|Keefe Tech HS|Gym||L|6554738
+2027-01-04|7:00 PM|vs|Clinton Public Schools|Maynard High School|MHS Gym||L|8057246
+2027-01-06|7:00 PM|vs|Narragansett Regional|Maynard High School|MHS Gym||N|4532443
+2027-01-12|7:00 PM|vs|Littleton|Maynard High School|MHS Gym||L|4532452
+2027-01-15|6:00 PM|@|Tyngsborough|Tyngsborough HS|Gym||L|5751688
+2027-01-19|6:30 PM|@|Quabbin|Quabbin|HS Gym||L|6009742
+2027-01-22|7:00 PM|vs|Lunenburg Middle High School|Maynard High School|MHS Gym||L|1499575
+2027-01-26|7:00 PM|@|Hudson High School|Hudson High School|Hudson High School Gym||L|6615705
+2027-01-28|6:00 PM|@|Clinton Public Schools|Clinton High School|Clinton High School Gymnasium||L|8057246
+2027-02-05|7:00 PM|@|Littleton|Littleton High School|Gymnasium||L|4532452
+2027-02-09|7:00 PM|vs|Tyngsborough|Maynard High School|MHS Gym||L|5751688
+2027-02-11|6:30 PM|@|Hopedale Jr/Sr High School|Hopedale High School|Gym Draper 13 Dutcher Street Hopedale||L|5966997
+2027-02-13|TBA|@|@ TBA|Not Listed|||T|
+2027-02-15|TBA|@|@ TBA|Clark University|Kneller Center||T|
+2027-02-19|TBA|@|@ TBA|Clark University|Kneller Center||T|
+#bjv
+2026-12-11|5:30 PM|@|Nashoba Regional - JV1|Nashoba Regional HS|Gym A (Upper Gym)||N|9273621
+2026-12-15|5:30 PM|vs|Quabbin|Maynard High School|MHS Gym||L|6009739
+2026-12-18|5:30 PM|@|Lunenburg Middle High School - JV|Lunenburg Middle High School|Memorial Gymnasium||L|10901006
+2026-12-22|5:30 PM|vs|Hudson High School - JV1|Maynard High School|MHS Gym||L|6615706
+2026-12-29|4:30 PM|vs|Sutton High School|Maynard High School|MHS Gym||N|5967010
+2026-12-31|10:00 AM|@|Keefe Technical High School|Keefe Tech HS|Gym||L|6554739
+2027-01-04|5:30 PM|vs|Clinton Public Schools - JV1|Maynard High School|MHS Gym||L|8057250
+2027-01-06|5:30 PM|vs|Narragansett Regional|Maynard High School|MHS Gym||N|4532463
+2027-01-12|5:30 PM|vs|Littleton - JV1|Maynard High School|MHS Gym||L|4532468
+2027-01-15|4:30 PM|@|Tyngsborough - JV I|Tyngsborough HS|Gym||L|5751689
+2027-01-19|5:00 PM|@|Quabbin|Quabbin|HS Gym||L|6009739
+2027-01-22|5:30 PM|vs|Lunenburg Middle High School - JV2|Maynard High School|MHS Gym||L|1500420
+2027-01-26|5:30 PM|@|Hudson High School - JV1|Hudson High School|Hudson High School Gym||L|6615706
+2027-01-28|4:30 PM|@|Clinton Public Schools - JV1|Clinton High School|Clinton High School Gymnasium||L|8057250
+2027-02-05|5:30 PM|@|Littleton - JV1|Littleton High School|Gymnasium||L|4532468
+2027-02-09|5:30 PM|vs|Tyngsborough - JV I|Maynard High School|MHS Gym||L|5751689
+2027-02-11|5:00 PM|@|Hopedale Jr/Sr High School|Hopedale High School|Gym Draper 13 Dutcher Street Hopedale||L|5966998
