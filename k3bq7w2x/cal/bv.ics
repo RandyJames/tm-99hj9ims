@@ -1,0 +1,278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Maynard Tigers//MHS Basketball Media//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MHS Boys Varsity Basketball
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:105074065-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261204T160000
+DTEND;TZID=America/New_York:20261204T173000
+SUMMARY:🏀 BV @ Acton-Boxborough (scrimmage)
+LOCATION:Acton-Boxborough Regional High School — Upper Gym (Regan Gym)
+DESCRIPTION:Boys Varsity · Scrimmage\nSchedule\, scores & video: https://
+ randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104338775-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261208T173000
+DTEND;TZID=America/New_York:20261208T190000
+SUMMARY:🏀 BV @ Waltham (scrimmage)
+LOCATION:Waltham HS — Main Gym
+DESCRIPTION:Boys Varsity · Scrimmage\nSchedule\, scores & video: https://
+ randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:102207374-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:🏀 BV @ Nashoba — W 56-42
+LOCATION:Nashoba Regional HS — Gym A (Upper Gym)
+DESCRIPTION:Boys Varsity · Non-league\nSchedule\, scores & video: https:/
+ /randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/\nYouTube: https://youtu.be/
+ TMWmWriUZIE
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013057-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T203000
+SUMMARY:🏀 BV vs Quabbin
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:101207983-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:🏀 BV @ Lunenburg
+LOCATION:Lunenburg Middle High School — Memorial Gymnasium
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013191-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:🏀 BV vs Hudson
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013242-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T193000
+SUMMARY:🏀 BV vs Sutton
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity · Non-league\nSchedule\, scores & video: https:/
+ /randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:102171695-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T133000
+SUMMARY:🏀 BV @ Keefe Tech
+LOCATION:Keefe Tech HS — Gym
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013285-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T203000
+SUMMARY:🏀 BV vs Clinton
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013310-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T203000
+SUMMARY:🏀 BV vs Narragansett
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity · Non-league\nSchedule\, scores & video: https:/
+ /randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013369-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T203000
+SUMMARY:🏀 BV vs Littleton
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:103986015-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T193000
+SUMMARY:🏀 BV @ Tyngsborough
+LOCATION:Tyngsborough HS — Gym
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:103527869-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270119T183000
+DTEND;TZID=America/New_York:20270119T200000
+SUMMARY:🏀 BV @ Quabbin
+LOCATION:Quabbin — HS Gym
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013483-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T203000
+SUMMARY:🏀 BV vs Lunenburg
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104156501-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T203000
+SUMMARY:🏀 BV @ Hudson
+LOCATION:Hudson High School — Hudson High School Gym
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:101221518-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270128T180000
+DTEND;TZID=America/New_York:20270128T193000
+SUMMARY:🏀 BV @ Clinton
+LOCATION:Clinton High School — Clinton High School Gymnasium
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:102631388-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270205T190000
+DTEND;TZID=America/New_York:20270205T203000
+SUMMARY:🏀 BV @ Littleton
+LOCATION:Littleton High School — Gymnasium
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104013523-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T203000
+SUMMARY:🏀 BV vs Tyngsborough
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:103979363-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270211T183000
+DTEND;TZID=America/New_York:20270211T200000
+SUMMARY:🏀 BV @ Hopedale
+LOCATION:Hopedale High School — Gym Draper 13 Dutcher Street Hopedale
+DESCRIPTION:Boys Varsity\nSchedule\, scores & video: https://randyjames.gi
+ thub.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104015602-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🏀 BV @ Tournament — opponent TBA (time TBA)
+LOCATION:
+DESCRIPTION:Boys Varsity · Tournament (if qualified)\nSchedule\, scores &
+  video: https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104015725-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🏀 BV @ Tournament — opponent TBA (time TBA)
+LOCATION:Clark University — Kneller Center
+DESCRIPTION:Boys Varsity · Tournament (if qualified)\nSchedule\, scores &
+  video: https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104015779-bv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🏀 BV @ Tournament — opponent TBA (time TBA)
+LOCATION:Clark University — Kneller Center
+DESCRIPTION:Boys Varsity · Tournament (if qualified)\nSchedule\, scores &
+  video: https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/bv/
+END:VEVENT
+END:VCALENDAR

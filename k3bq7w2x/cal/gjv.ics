@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Maynard Tigers//MHS Basketball Media//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MHS Girls Junior Varsity Basketball
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:104012526-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261211T163000
+DTEND;TZID=America/New_York:20261211T180000
+SUMMARY:🏀 GJV vs Nashoba
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity · Non-league\nSchedule\, scores & video:
+  https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:103527930-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261215T163000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:🏀 GJV @ Quabbin
+LOCATION:Quabbin — HS Gym
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012549-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261218T173000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:🏀 GJV vs Lunenburg
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104155794-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20261222T173000
+DTEND;TZID=America/New_York:20261222T190000
+SUMMARY:🏀 GJV @ Hudson
+LOCATION:Hudson High School — HHS GYM - MAIN COURT
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:101221347-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270104T163000
+DTEND;TZID=America/New_York:20270104T180000
+SUMMARY:🏀 GJV @ Clinton
+LOCATION:Clinton High School — Clinton High School Gymnasium
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:102631009-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270112T173000
+DTEND;TZID=America/New_York:20270112T190000
+SUMMARY:🏀 GJV @ Littleton
+LOCATION:Littleton High School — Gymnasium
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012582-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270115T173000
+DTEND;TZID=America/New_York:20270115T190000
+SUMMARY:🏀 GJV vs Tyngsborough
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012631-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270119T173000
+DTEND;TZID=America/New_York:20270119T190000
+SUMMARY:🏀 GJV vs Quabbin
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:101266066-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270122T173000
+DTEND;TZID=America/New_York:20270122T190000
+SUMMARY:🏀 GJV @ Lunenburg
+LOCATION:Lunenburg Middle High School — Memorial Gymnasium
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012654-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270126T173000
+DTEND;TZID=America/New_York:20270126T190000
+SUMMARY:🏀 GJV vs Hudson
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:103992910-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270128T163000
+DTEND;TZID=America/New_York:20270128T180000
+SUMMARY:🏀 GJV @ Lincoln-Sudbury
+LOCATION:Lincoln-Sudbury Regional High School (Sudbury) — Gym 1
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012794-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270129T173000
+DTEND;TZID=America/New_York:20270129T190000
+SUMMARY:🏀 GJV vs Clinton
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012842-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270202T173000
+DTEND;TZID=America/New_York:20270202T190000
+SUMMARY:🏀 GJV vs AMSA
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity · Non-league\nSchedule\, scores & video:
+  https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:104012960-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270205T173000
+DTEND;TZID=America/New_York:20270205T190000
+SUMMARY:🏀 GJV vs Littleton
+LOCATION:Maynard High School — MHS Gym\, 1 Tiger Drive\, Maynard\, MA 01
+ 754
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+BEGIN:VEVENT
+UID:103985554-gjv@mhs-basketball
+DTSTAMP:20261212T233212Z
+DTSTART;TZID=America/New_York:20270209T163000
+DTEND;TZID=America/New_York:20270209T180000
+SUMMARY:🏀 GJV @ Tyngsborough
+LOCATION:Tyngsborough HS — Gym
+DESCRIPTION:Girls Junior Varsity\nSchedule\, scores & video: https://randy
+ james.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+URL:https://randyjames.github.io/tm-99hj9ims/k3bq7w2x/gjv/
+END:VEVENT
+END:VCALENDAR
