@@ -205,7 +205,7 @@ let schedFilter = 'all';
 function fldClass(g){ if(g.fld==='MHS Gym') return 'alumni'; return 'away'; }
 function fldTag(g,short){ if(!g.fld) return ''; const c=fldClass(g); const txt = (c==='away' && short) ? '@ '+g.fld.split(' — ')[0] : g.fld; return `<span class="fld ${c}" title="${g.fld}">${txt}</span>`; }
 function isScrim(g){ return /scrimmage/i.test(g.n||'') || g.r==='Scrimmage'; }
-function orTag(g){ return g.or ? `<span class="orec" title="Opponent league record (W-L-T), from Arbiter">${g.or}</span>` : ''; }
+function orTag(g){ return ''; }
 function isOff(g){ return g.r==='Canceled' || (g.r||'').startsWith('PPD'); }
 function resClass(r,g){ if(g && isOff(g)) return 'off'; if(g && isScrim(g)) return 'scrim'; if(!r) return 'up'; const c=r[0]; return (c==='W'||c==='L'||c==='T') && r!=='TBD' ? c : 'up'; }
 
@@ -228,7 +228,7 @@ function render(){
       return `<div class="game ${isNext?'next':''}">
         <div class="date"><div class="dow">${f.dow}</div><div class="day">${f.day}</div><div class="mon">${f.mon}</div></div>
         <div><div class="opp"><span class="ha ${g.ha}">${g.ha==='H'?'HOME':'AWAY'}</span>${g.ha==='H'?'vs':'@'} ${g.opp} ${orTag(g)}</div>
-             <div class="meta">${g.t} ${fldTag(g,false)}${isNext?' · <span class="nextbadge">NEXT GAME</span>':''}${(g.n && !scrim)?' · <span class="note">'+g.n+'</span>':''}${scrim?' · <span class="scrimbadge">SCRIMMAGE · not in record</span>':''}${(!g.v.length && f.past && g.r && g.r!=='TBD' && g.r!=='Canceled' && !g.r.startsWith('PPD'))?' · no video':''}</div></div>
+             <div class="meta">${g.t} ${fldTag(g,false)}${isNext?' · <span class="nextbadge">NEXT GAME</span>':''}${(g.n && !scrim)?' · <span class="note">'+g.n+'</span>':''}${scrim?' · <span class="scrimbadge">SCRIMMAGE</span>':''}${(!g.v.length && f.past && g.r && g.r!=='TBD' && g.r!=='Canceled' && !g.r.startsWith('PPD'))?' · no video':''}</div></div>
         <div class="res ${rc}">${g.r || (f.past?'—':'upcoming')}</div>
         <div class="vids">${vids}</div>
       </div>`;
@@ -273,7 +273,7 @@ function buildSchedule(){
 
 /* ---------- tabs ---------- */
 const VIEWS = [{key:'all', name:'Full Schedule', sub:'all teams', color:'var(--orange)', wide:true},
-               ...TEAMS.map(t => ({key:t.key, name:t.name, sub:`${t.rec[0]}-${t.rec[1]}${t.rec[2]?'-'+t.rec[2]:''}`, color:t.color})),
+               ...TEAMS.map(t => ({key:t.key, name:t.name, sub:(n=>n+' video'+(n===1?'':'s'))(t.games.reduce((a,g)=>a+g.v.length,0)), color:t.color})),
                {key:'opp', name:'Opponents', sub:'scouting', color:'#455A64', wide:true}];
 
 VIEWS.forEach((v,i) => {
@@ -290,7 +290,6 @@ TEAMS.forEach(t => {
   const nv = t.games.reduce((n,g)=>n+g.v.length,0);
   const p = document.createElement('section'); p.className='panel'; p.id='p-'+t.key; p.style.setProperty('--tc', t.color); p.style.setProperty('--tcsoft', t.color+'40');
   p.innerHTML = `<div class="teamhead"><h2>${t.name}</h2>
-      <span class="rec" title="Win-loss from countable games only. Scrimmages, cancellations and postponements are excluded (matches Arbiter)."><span class="w">${t.rec[0]} W</span><span class="l">${t.rec[1]} L</span>${t.rec[2]?`<span class="t">${t.rec[2]} T</span>`:''}</span>
       <span class="meta">${nv} video${nv===1?'':'s'} · <a href="${t.maxpreps}" target="_blank" rel="noopener">MaxPreps</a></span></div>
     <div class="albums${t.media?' two':''}">${t.photos.length ? t.photos.map(a=> t.thumbs.length
         ? `<a class="strip" href="${a.u}" target="_blank" rel="noopener" title="${a.l}"><div class="grid">${t.thumbs.map(u=>`<img src="${u}=w480-h320-c" alt="" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`).join('')}</div><div class="wm"><b>Photos</b></div><div class="cap"><i>📸 ${a.l.replace(/ \(Google Photos.*$/,'')}</i><span>View album →</span></div></a>`
@@ -327,15 +326,14 @@ function renderOpps(){
       : `<div class="nofoot">No 2026–27 footage found online yet.</div>`;
     return `<div class="oc ${o.done?'done':''}" style="--c:${t.color};--tc:${t.color}">
       <h3>${o.name} <a href="${o.arb}" target="_blank" rel="noopener">Arbiter ↗</a></h3>
-      <div><span class="lgrec">${o.lg}<small>league</small></span> <span class="ovr">· ${o.all} overall</span></div>
       <div class="sub">vs Maynard</div>${meets}
       <div class="sub">Scouting footage</div>${foot}
     </div>`;
   }).join('');
   op.innerHTML = `<div class="teamhead"><h2 style="border-left-color:#455A64">Opponents</h2>
-      <span class="meta">League opponents · records from <a href="https://www.arbiterlive.com/Teams?entityId=14145" target="_blank" rel="noopener">Arbiter Live</a> as of ${OPP_SYNCED}</span></div>
+      <span class="meta">League opponents · schedule from Arbiter Live</span></div>
     <div class="oppteams">${TEAMS.map(x=>`<button data-o="${x.key}" class="${x.key===oppTeam?'on':''}" style="--c:${x.color}">${x.name}</button>`).join('')}</div>
-    <p class="oppnote">Big number = opponent's <b>league</b> record (W-L). Soonest opponent first. ▶️ full game · 🔴 upcoming free live stream · ✨ highlight · 📺 free channel that posts their games. All links are free (no NFHS).</p>
+    <p class="oppnote">Soonest opponent first. ▶️ full game · 🔴 upcoming free live stream · ✨ highlight · 📺 free channel that posts their games. All links are free (no NFHS).</p>
     <div class="opps">${cards}</div>`;
   op.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { oppTeam = b.dataset.o; renderOpps(); });
 }
