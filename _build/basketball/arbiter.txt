@@ -2,7 +2,7 @@
 2026-12-07|7:00 PM|@|Concord-Carlisle High School|Concord Carlisle High School|Hayes Gymnasium||S|4467339|105649051
 2026-12-11|6:00 PM|vs|Nashoba Regional|Maynard High School|MHS Gym|L 47-52|N|4439274|104012525
 2026-12-15|6:00 PM|@|Quabbin|Quabbin|HS Gym|W 49-32|L|4439304|103527929
-2026-12-18|7:00 PM|vs|Lunenburg Middle High School|Maynard High School|MHS Gym||L|4439028|104012546
+2026-12-18|7:00 PM|vs|Lunenburg Middle High School|Maynard High School|MHS Gym|W 47-43|L|4439028|104012546
 2026-12-22|7:00 PM|@|Hudson High School|Hudson High School|HHS GYM - MAIN COURT||L|4438955|104155789
 2026-12-28|4:00 PM|@|Hopedale Jr/Sr High School|Millis High School|Marak Gymnasium||N|5227059|100666142
 2027-01-04|6:00 PM|@|Clinton Public Schools|Clinton High School|Clinton High School Gymnasium||L|4438935|101221338
@@ -40,7 +40,7 @@
 2026-12-08|5:30 PM|@|Waltham High School|Waltham HS|Main Gym||S|4457156|104338775
 2026-12-11|7:00 PM|@|Nashoba Regional|Nashoba Regional HS|Gym A (Upper Gym)|W 56-42|N|7645809|102207374
 2026-12-15|7:00 PM|vs|Quabbin|Maynard High School|MHS Gym|W 61-50|L|6009742|104013057
-2026-12-18|7:00 PM|@|Lunenburg Middle High School|Lunenburg Middle High School|Memorial Gymnasium||L|1499575|101207983
+2026-12-18|7:00 PM|@|Lunenburg Middle High School|Lunenburg Middle High School|Memorial Gymnasium|W 58-43|L|1499575|101207983
 2026-12-22|7:00 PM|vs|Hudson High School|Maynard High School|MHS Gym||L|6615705|104013191
 2026-12-29|6:00 PM|vs|Sutton High School|Maynard High School|MHS Gym||N|5967009|104013242
 2026-12-31|12:00 PM|@|Keefe Technical High School|Keefe Tech HS|Gym||L|6554738|102171695
@@ -61,7 +61,7 @@
 #bjv
 2026-12-11|5:30 PM|@|Nashoba Regional - JV1|Nashoba Regional HS|Gym A (Upper Gym)||N|9273621|102207376
 2026-12-15|5:30 PM|vs|Quabbin|Maynard High School|MHS Gym||L|6009739|104013058
-2026-12-18|5:30 PM|@|Lunenburg Middle High School - JV|Lunenburg Middle High School|Memorial Gymnasium||L|10901006|101207968
+2026-12-18|5:30 PM|@|Lunenburg Middle High School - JV|Lunenburg Middle High School|Memorial Gymnasium|W 41-32|L|10901006|101207968
 2026-12-22|5:30 PM|vs|Hudson High School - JV1|Maynard High School|MHS Gym||L|6615706|104013193
 2026-12-29|4:30 PM|vs|Sutton High School|Maynard High School|MHS Gym||N|5967010|104013244
 2026-12-31|10:00 AM|@|Keefe Technical High School|Keefe Tech HS|Gym||L|6554739|102171921
