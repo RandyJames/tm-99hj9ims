@@ -3,7 +3,7 @@
 2026-12-11|6:00 PM|vs|Nashoba Regional|Maynard High School|MHS Gym|L 47-52|N|4439274|104012525
 2026-12-15|6:00 PM|@|Quabbin|Quabbin|HS Gym|W 49-32|L|4439304|103527929
 2026-12-18|7:00 PM|vs|Lunenburg Middle High School|Maynard High School|MHS Gym|W 47-43|L|4439028|104012546
-2026-12-22|7:00 PM|@|Hudson High School|Hudson High School|HHS GYM - MAIN COURT||L|4438955|104155789
+2026-12-22|7:00 PM|@|Hudson High School|Hudson High School|HHS GYM - MAIN COURT|L 44-62|L|4438955|104155789
 2026-12-28|4:00 PM|@|Hopedale Jr/Sr High School|Millis High School|Marak Gymnasium||N|5227059|100666142
 2027-01-04|6:00 PM|@|Clinton Public Schools|Clinton High School|Clinton High School Gymnasium||L|4438935|101221338
 2027-01-12|7:00 PM|@|Littleton|Littleton High School|Gymnasium||L|4438969|102631008
