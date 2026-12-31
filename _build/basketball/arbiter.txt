@@ -64,7 +64,7 @@
 2026-12-18|5:30 PM|@|Lunenburg Middle High School - JV|Lunenburg Middle High School|Memorial Gymnasium|W 41-32|L|10901006|101207968
 2026-12-22|5:30 PM|vs|Hudson High School - JV1|Maynard High School|MHS Gym||L|6615706|104013193
 2026-12-29|4:30 PM|vs|Sutton High School|Maynard High School|MHS Gym||N|5967010|104013244
-2026-12-31|10:30 AM|@|Keefe Technical High School|Keefe Tech HS|Gym||L|6554739|102171921
+2026-12-31|10:30 AM|@|Keefe Technical High School|Keefe Tech HS|Gym|W 55-41|L|6554739|102171921
 2027-01-04|5:30 PM|vs|Clinton Public Schools - JV1|Maynard High School|MHS Gym||L|8057250|104013286
 2027-01-06|5:30 PM|vs|Narragansett Regional|Maynard High School|MHS Gym||N|4532463|104013311
 2027-01-12|5:30 PM|vs|Littleton - JV1|Maynard High School|MHS Gym||L|4532468|104013371
